@@ -832,7 +832,8 @@
             themeToggleLightIcon.classList.remove('hidden');
             mobileLightIcon.classList.remove('hidden');
         } else {
-            document.documentElement.classList.remove('dark');
+            document.documentElement.classList.add('dark');
+            localStorage.setItem('color-theme','dark');
             themeToggleDarkIcon.classList.remove('hidden');
             mobileDarkIcon.classList.remove('hidden');
         }
@@ -844,7 +845,8 @@
             mobileLightIcon.classList.toggle('hidden');
 
             if (document.documentElement.classList.contains('dark')) {
-                document.documentElement.classList.remove('dark');
+                document.documentElement.classList.add('dark');
+            localStorage.setItem('color-theme','dark');
                 localStorage.setItem('color-theme', 'light');
             } else {
                 document.documentElement.classList.add('dark');
